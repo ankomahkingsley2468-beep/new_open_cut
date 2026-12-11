@@ -19,3 +19,10 @@ Development is isolated on `integration/android-port`. The `main` branch has not
 ## Completion standard
 
 No release will be described as complete until Android build/install checks and real media import, timeline editing, project save/reopen, rendering, and playback of exported files have been verified. Tests that cannot be run will be explicitly reported.
+
+## Android implementation research
+
+- [Android editor candidate review](docs/REPOSITORY_CANDIDATE_REVIEW.md)
+- [CI candidate evaluation workflow](.github/workflows/android-candidate-evaluation.yml)
+
+The leading Android implementation candidate is evaluated in a separate CI checkout. It is not yet copied into this repository or represented as the official upstream OpenCut rewrite. See the review for licensing, feature, and test caveats.
