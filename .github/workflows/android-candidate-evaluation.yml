@@ -1,4 +1,5 @@
 name: Android candidate evaluation
+# Re-triggered for a fresh candidate build verification.
 
 on:
   workflow_dispatch:
